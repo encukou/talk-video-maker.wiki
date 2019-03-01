@@ -1,5 +1,5 @@
-Sample videos and a config file are at here; put them all in one directory:
-https://drive.google.com/open?id=0BzQVTQ78mLIUSWlOSmJ5TVV2Y1U
+Sample videos and a config file are available from Petr, `encukou` on Gmail.com. (I can put them online again; I've removed them as they were taking up too much space.)
+Put them all in one directory.
 
 A script to put them together is at:
 https://github.com/encukou/talk-video-maker
