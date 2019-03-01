@@ -1,5 +1,5 @@
-Ukázková videa a konfigurační soubor jsou tady, dej si je všechny do jednoho adresáře:
-https://drive.google.com/open?id=0BzQVTQ78mLIUSWlOSmJ5TVV2Y1U
+Ukázková videa a konfigurační soubor jsou k dispozici od Petra, `encukou` na Gmail.com. (Můžu je dát znovu přímo ke stažení, smazal jsem je kvůli velikosti.)
+Dej si je všechny do jednoho adresáře:
 
 Skript, který je sestříhá, je na:
 https://github.com/encukou/talk-video-maker
